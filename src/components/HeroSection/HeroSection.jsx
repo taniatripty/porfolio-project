@@ -8,10 +8,10 @@ import CircularText from "./CircularText";
 
 const HeroSection = () => {
   const socialLinks = [
-    { icon: <FaGithub />, url: "https://github.com/yourusername", color: "hover:text-gray-300", tooltip: "GitHub" },
-    { icon: <FaLinkedin />, url: "https://linkedin.com/in/yourusername", color: "hover:text-blue-400", tooltip: "LinkedIn" },
-    { icon: <FaTwitter />, url: "https://twitter.com/yourusername", color: "hover:text-cyan-400", tooltip: "Twitter" },
-    { icon: <HiOutlineMail />, url: "mailto:your.email@example.com", color: "hover:text-red-400", tooltip: "Email" },
+    { icon: <FaGithub />, url: "https://github.com/taniatripty", color: "hover:text-gray-300", tooltip: "GitHub" },
+    { icon: <FaLinkedin />, url: "https://www.linkedin.com/in/tania-tripty/", color: "hover:text-blue-400", tooltip: "LinkedIn" },
+    
+    { icon: <HiOutlineMail />, url: "mailto:taniatripty381@gmail.com", color: "hover:text-red-400", tooltip: "Email" },
   ];
 
   const skills = [
@@ -22,7 +22,7 @@ const HeroSection = () => {
   ];
 
   return (
-    <section id="home" className="min-h-screen flex items-center justify-center px-4 md:px-8 lg:px-16 relative overflow-hidden ">
+    <section id="home" className="min-h-screen flex items-center justify-center px-4 md:px-8 lg:px-16 relative overflow-hidden bg-gradient-to-br from-gray-900 via-blue-900 to-cyan-900">
       {/* Animated particles */}
       {[...Array(20)].map((_, i) => (
         <motion.div
