@@ -12,7 +12,9 @@ const Mainlayout = () => {
             <main className="relative z-10 min-h-screen p-4 md:p-8">
                 <Outlet></Outlet>
             </main>
-            <Footer></Footer>
+            <Footer>
+                
+            </Footer>
         </div>
     );
 };

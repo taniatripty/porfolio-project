@@ -1,5 +1,6 @@
 import React from "react";
 import { FaGithub, FaLinkedin, FaTwitter, FaFacebook } from "react-icons/fa";
+import { FaEnvelope } from "react-icons/fa6";
 
 export default function Footer() {
   return (
@@ -21,16 +22,16 @@ export default function Footer() {
 
         {/* Right: Social Links */}
         <div className="flex gap-6 text-2xl">
-          <a href="https://github.com/yourusername" target="_blank" rel="noopener noreferrer" className="hover:text-white transition">
+          <a href="https://github.com/taniatripty" target="_blank" rel="noopener noreferrer" className="hover:text-white transition">
             <FaGithub />
           </a>
-          <a href="https://linkedin.com/in/yourusername" target="_blank" rel="noopener noreferrer" className="hover:text-white transition">
+          <a href="https://www.linkedin.com/in/tania-tripty/" target="_blank" rel="noopener noreferrer" className="hover:text-white transition">
             <FaLinkedin />
           </a>
-          <a href="https://twitter.com/yourusername" target="_blank" rel="noopener noreferrer" className="hover:text-white transition">
-            <FaTwitter />
+           <a href="mailto:taniatripty381@gmail.com" target="_blank" rel="noopener noreferrer" className="hover:text-white transition">
+            <FaEnvelope />
           </a>
-          <a href="https://facebook.com/yourusername" target="_blank" rel="noopener noreferrer" className="hover:text-white transition">
+          <a href="https://web.facebook.com/tania.tripty.5/" target="_blank" rel="noopener noreferrer" className="hover:text-white transition">
             <FaFacebook />
           </a>
         </div>
