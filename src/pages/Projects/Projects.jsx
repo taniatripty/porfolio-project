@@ -46,7 +46,7 @@ const Projects = () => {
     <section
       id="projects"
       className="w-full py-20 px-4 sm:px-8 min-h-screen flex flex-col items-center 
-                 bg-gradient-to-b from-slate-950 via-slate-900 to-slate-950"
+                 "
     >
       {/* Heading */}
       <motion.div 
@@ -55,14 +55,14 @@ const Projects = () => {
         transition={{ duration: 0.5 }}
         className="flex flex-col items-center mb-12 sm:mb-16 w-full max-w-7xl"
       >
-        <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-indigo-400 to-purple-400 mb-4 text-center">
+        <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold bg-clip-text text-transparent bg-gradient-to-r from-blue-500 to-cyan-400 mb-4 text-center">
           My Projects
         </h1>
         <motion.div
           initial={{ width: 0 }}
           animate={{ width: "100%" }}
           transition={{ duration: 0.8, delay: 0.3 }}
-          className="h-1 bg-gradient-to-r from-transparent via-purple-400 to-transparent w-full max-w-2xl"
+          className="h-1 bg-gradient-to-r from-transparent via-blue-400  to-transparent w-full max-w-2xl"
         />
         <p className="mt-6 text-gray-400 text-center max-w-3xl">
           Here are some of my featured projects. Click on any project to view detailed case study.

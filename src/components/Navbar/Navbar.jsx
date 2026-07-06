@@ -25,10 +25,10 @@ export default function Navbar() {
           smooth={true}
           duration={500}
           offset={-70}
-          className="flex items-center gap-2 cursor-pointer text-indigo-400 font-bold text-2xl tracking-tight hover:text-indigo-300 transition"
+          className="flex items-center gap-2 cursor-pointer text-blue-400 font-bold text-2xl tracking-tight hover:text-indigo-300 transition"
         >
           <Logo initial="T" size={44} speed="5s" />
-          <span className="bg-gradient-to-r from-indigo-400 to-purple-400 bg-clip-text text-transparent">
+          <span className="bg-gradient-to-r from-blue-500 to-cyan-400 bg-clip-text text-transparent">
             Tania Tripty
           </span>
         </ScrollLink>
@@ -43,20 +43,20 @@ export default function Navbar() {
               duration={500}
               offset={-70}
               spy={true}
-              activeClass="text-indigo-400"
-              className="relative flex items-center gap-2 px-2 py-2 text-gray-200 hover:text-indigo-300 font-medium transition group"
+              activeClass="text-blue-400"
+              className="relative flex items-center gap-2 px-2 py-2 text-gray-200 hover:text-blue-400 font-medium transition group"
             >
               {link.icon}
               {link.name}
-              <span className="absolute left-0 -bottom-0.5 h-0.5 w-0 bg-indigo-400 transition-all duration-300 group-hover:w-full"></span>
+              <span className="absolute left-0 -bottom-0.5 h-0.5 w-0 bg-blue-400 transition-all duration-300 group-hover:w-full"></span>
             </ScrollLink>
           ))}
 
           {/* Resume Button */}
           <a
-            href="/resume.pdf"
+            href="/Resumetania.pdf"
             download
-            className="relative px-5 py-2 rounded-lg bg-gradient-to-r from-indigo-500 to-purple-600 text-white font-medium shadow-md hover:shadow-lg hover:shadow-purple-400/30 transition"
+            className="relative px-5 py-2 rounded-lg bg-gradient-to-r from-blue-500 to-cyan-400 text-white font-medium shadow-md hover:shadow-lg hover:shadow-purple-400/30 transition"
           >
             Download Resume
           </a>
@@ -66,7 +66,7 @@ export default function Navbar() {
         <div className="md:hidden">
           <button
             onClick={() => setIsOpen(!isOpen)}
-            className="text-gray-200 text-2xl hover:text-indigo-400 transition"
+            className="text-gray-200 text-2xl hover:text-blue-400 transition"
           >
             {isOpen ? <FaTimes /> : <FaBars />}
           </button>
@@ -97,7 +97,7 @@ export default function Navbar() {
 
             {/* Resume Button */}
             <a
-              href="/resume.pdf"
+              href="/Resumetania.pdf"
               download
               className="mt-4 relative px-5 py-3 rounded-lg bg-gradient-to-r from-indigo-500 to-purple-600 text-white font-medium shadow-md hover:shadow-lg hover:shadow-purple-400/30 transition"
               onClick={() => setIsOpen(false)}

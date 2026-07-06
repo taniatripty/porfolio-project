@@ -1,6 +1,7 @@
 
 
 import React, { useRef } from "react";
+import { motion } from "framer-motion";
 import emailjs from "@emailjs/browser";
 import { FaEnvelope, FaPhone, FaWhatsapp, FaMapMarkerAlt } from "react-icons/fa";
 import Swal from "sweetalert2";
@@ -50,9 +51,15 @@ export default function Contact() {
 
   return (
     <section className="min-h-screen text-white py-16 px-4 flex flex-col items-center">
-      <h2 className="text-4xl md:text-5xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-blue-500 to-cyan-400 mb-12">
+      <h2 className="text-4xl md:text-5xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-blue-500 to-cyan-400 mb-5">
         Contact Me
       </h2>
+       <motion.div
+            initial={{ width: 0 }}
+            animate={{ width: "100%" }}
+            transition={{ duration: 0.8, delay: 0.3 }}
+            className="h-1 bg-gradient-to-r from-transparent via-blue-400 to-transparent mb-6 w-full max-w-xs sm:max-w-md md:max-w-2xl"
+          />
 
       <div className="max-w-7xl w-full grid grid-cols-1 md:grid-cols-2 gap-10">
         {/* Left Column: Contact Info */}

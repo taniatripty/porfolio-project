@@ -39,7 +39,7 @@ const HeroSection = () => {
             className="text-3xl md:text-4xl font-bold mb-2"
           >
             Hi, I'm{" "}
-            <span className="bg-gradient-to-r from-indigo-400 to-purple-400 bg-clip-text text-transparent">
+            <span className="bg-gradient-to-r from-blue-500 to-cyan-400 bg-clip-text text-transparent">
               Tania Tripty
             </span>
           </motion.h1>
@@ -86,9 +86,9 @@ const HeroSection = () => {
             <motion.a
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
-              href="/resume.pdf"
+              href="/Resumetania.pdf"
               download
-              className="flex items-center gap-2 px-6 py-3 bg-gradient-to-r from-indigo-500 to-purple-600 text-white font-medium rounded-full shadow-lg hover:shadow-purple-400/30 transition-all"
+              className="flex items-center gap-2 px-6 py-3 bg-gradient-to-r from-blue-500 to-cyan-400 text-white font-medium rounded-full shadow-lg hover:shadow-purple-400/30 transition-all"
             >
               <FaFileDownload /> Download Resume
             </motion.a>
@@ -96,7 +96,7 @@ const HeroSection = () => {
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
               href="#contact"
-              className="flex items-center gap-2 px-6 py-3 border border-indigo-400 text-indigo-400 hover:text-white font-medium rounded-full hover:bg-indigo-400 hover:bg-opacity-10 transition-all"
+              className="flex items-center gap-2 px-6 py-3 border border-blue-400 text-blue-400 hover:text-white font-medium rounded-full hover:bg-indigo-400 hover:bg-opacity-10 transition-all"
             >
               <HiOutlineMail /> Contact Me
             </motion.a>
