@@ -86,7 +86,7 @@ const HeroSection = () => {
             <motion.a
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
-              href="/Resumetania.pdf"
+              href="/tania.pdf"
               download
               className="flex items-center gap-2 px-6 py-3 bg-gradient-to-r from-blue-500 to-cyan-400 text-white font-medium rounded-full shadow-lg hover:shadow-purple-400/30 transition-all"
             >

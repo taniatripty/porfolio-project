@@ -54,7 +54,7 @@ export default function Navbar() {
 
           {/* Resume Button */}
           <a
-            href="/Resumetania.pdf"
+            href="/tania.pdf"
             download
             className="relative px-5 py-2 rounded-lg bg-gradient-to-r from-blue-500 to-cyan-400 text-white font-medium shadow-md hover:shadow-lg hover:shadow-purple-400/30 transition"
           >
@@ -97,7 +97,7 @@ export default function Navbar() {
 
             {/* Resume Button */}
             <a
-              href="/Resumetania.pdf"
+              href="/tania.pdf"
               download
               className="mt-4 relative px-5 py-3 rounded-lg bg-gradient-to-r from-indigo-500 to-purple-600 text-white font-medium shadow-md hover:shadow-lg hover:shadow-purple-400/30 transition"
               onClick={() => setIsOpen(false)}
